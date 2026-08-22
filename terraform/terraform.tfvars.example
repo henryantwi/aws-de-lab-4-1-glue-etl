@@ -1,0 +1,23 @@
+# Copy this file to terraform.tfvars and adjust if needed.
+# The defaults already match the lab spec - no changes required for a standard run.
+
+aws_region  = "eu-west-1"
+environment = "dev"
+
+job_name          = "CustomerDataETL"
+glue_version      = "5.0"  # Spark 3.5. Use "4.0" for Spark 3.3.
+worker_type       = "G.1X"
+number_of_workers = 2
+timeout_minutes   = 20
+
+raw_prefix       = "raw"
+processed_prefix = "processed"
+rejected_prefix  = "rejected"
+scripts_prefix   = "scripts"
+temp_prefix      = "glue-temp"
+
+project     = "data-platform"
+lab         = "lab-4-1-glue-etl"
+owner       = "data-engineering-team"
+purpose     = "customer-data-etl"
+cost_center = "de-platform"

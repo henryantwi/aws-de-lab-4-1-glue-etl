@@ -1,0 +1,13 @@
+customer_id,email,signup_date,country,status
+C001,john@example.com,2024-01-15,US,active
+C002,jane@example.com,2024-01-20,CA,active
+C003,bob@example.com,2024-01-25,US,inactive
+C001,JOHN@EXAMPLE.COM,2024-01-15,usa,active
+C004,alice@example.com,2024-02-01,,unknown
+C005,charlie@example.com,01/15/2024,US,
+C006,diana@example.com,2024-02-10,us,active
+C002,jane@example.com,2024-01-20,Canada,active
+C007,eve@example.com,2024-02-15,GB,active
+C008,frank@example.com,2024-02-20,AU,active
+C009,not-an-email,2024-02-22,United Kingdom,active
+C010,grace@example.com,,Ghana,ACTIVE
